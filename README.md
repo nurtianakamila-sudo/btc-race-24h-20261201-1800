@@ -1,7 +1,11 @@
 # BTC Donchian Breakout Bot
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/nurtianakamila-sudo/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/nurtianakamila-sudo/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 A make.fun entry for **btc-race-24h-20261201-1800** — "Race a BTC trading bot
-live for 24 hours" ($100, 50 paid places).
+live for 24 hours" ($100, 50 paid places). Entered in [Race a BTC trading bot live for 24 hours](https://make.fun/bounty/btc-race-24h-20261201-1800) on make.fun.
 
 A long-only trend-following bot trading Coinbase Wrapped BTC (cbBTC) against
 USDC on 1-minute on-chain bars. It starts with $1,000 of paper money and
